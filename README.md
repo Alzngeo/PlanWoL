@@ -89,7 +89,7 @@
 
 ## 安装
 
-从 [Releases](https://github.com/Alzneo/PlanWoL/releases) 下载 APK，或自行构建后安装 `WOLScheduler.apk`：
+从 [发布](https://github.com/Alzngeo/PlanWoL/releases) 下载 APK，或自行构建后安装 `WOLScheduler.apk`：
 
 ```bash
 adb install -r WOLScheduler.apk
@@ -221,8 +221,8 @@ tab_plans=计划
 
 ## 链接
 
-- GitHub：<https://github.com/Alzneo/PlanWoL>
-- 问题反馈：<https://github.com/Alzneo/PlanWoL/issues>
+- GitHub：<https://github.com/Alzngeo/PlanWoL>
+- 问题反馈：<https://github.com/Alzngeo/PlanWoL/issues>
 
 ---
 
